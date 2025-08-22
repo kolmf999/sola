@@ -1,0 +1,31 @@
+HTTrack3.49-2+htsswf+htsjava launched on Fri, 22 Aug 2025 08:51:10 at https://inteiiblockchain.xyz/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://inteiiblockchain.xyz/ -O1 "C:\Users\philip godwin\Desktop\goddy\solaboy" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/GET (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/);// (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/}!./node_modules/vue-loader/lib/loaders/templateLoader.js?!./node_modules/cache-loader/dist/cjs.js?!./node_modules/vue-loader/lib/index.js?!./src/components/CoingeckoCoinPriceMarqueeWidget.vue?vue&type=template&id=60428174& (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/).Symbol; (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/+ it); (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/module.exports = function (exec) { (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/).document; (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/module.exports = {}; (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/module.exports = true; (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/exports.f = Object.getOwnPropertySymbols; (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/exports.f = {}.propertyIsEnumerable; (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Error when decompressing" (-1) at link https://inteiiblockchain.xyz/); (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/module.exports = false; (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/) (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/edge/ (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/node_modules/cache-loader/dist/cjs.js?!./node_modules/babel-loader/lib/index.js!./node_modules/cache-loader/dist/cjs.js?!./node_modules/vue-loader/lib/index.js?!./src/components/CoingeckoCoinPriceMarqueeWidget.vue?vue&type=script&lang=js& (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:06	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/gen/coingecko-coin-price-marquee-widget.js (from https://inteiiblockchain.xyz/widgets.coingecko.com/coingecko-coin-price-marquee-widget.js)
+08:52:07	Error: 	"Not Found" (404) at link https://inteiiblockchain.xyz/asset 26.html (from https://inteiiblockchain.xyz/wallets.html)
+08:52:07	Error: 	"Too Many Requests" (429) at link https://inteiiblockchain.xyz/images/asset 53.png (from https://inteiiblockchain.xyz/wallets.html)
+08:52:07	Error: 	"Too Many Requests" (429) at link https://inteiiblockchain.xyz/styles/form.css (from https://inteiiblockchain.xyz/fx.html)
+
+HTTrack Website Copier/3.49-2 mirror complete in 57 seconds : 86 links scanned, 65 files written (2804866 bytes overall) [1696397 bytes received at 29761 bytes/sec], 1650614 bytes transferred using HTTP compression in 29 files, ratio 25%, 17.2 requests per connection
+(20 errors, 0 warnings, 0 messages)
